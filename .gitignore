@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.vercel/
+.claude/
+
+# Contact-form messages received while running locally (private)
+.local/
+
+# Backup of the previous home-page design (copy these files back to restore it)
+.old-design/

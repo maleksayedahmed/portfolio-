@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Title, description and social-preview tags are static on purpose: link previews (WhatsApp, LinkedIn…) don't run JavaScript.
+       If you change your name or title in the admin panel, update these lines too. -->
+  <title>Malik Sayed Ahmed — Software Engineer</title>
+  <meta name="description" content="Malik Sayed Ahmed — software engineer building Laravel platforms, SaaS products, CRMs and healthcare systems.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Malik Sayed Ahmed — Software Engineer">
+  <meta property="og:description" content="Laravel & full-stack engineer. Platforms, SaaS products, CRMs and healthcare systems.">
+  <meta property="og:image" content="assets/img/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <script>
+    // Apply the visitor's saved light/dark choice before the page paints.
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="assets/js/file-notice.js"></script>
+  <script type="module" src="assets/js/site/home.js"></script>
+</head>
+<body id="top" class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="preview-banner"></div>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section id="hero" class="hero" aria-label="Introduction">
+      <div class="loading"><div class="spinner" aria-label="Loading"></div></div>
+    </section>
+    <section id="projects" class="section" hidden></section>
+    <section id="services" class="section" hidden></section>
+    <section id="about" class="section" hidden></section>
+    <section id="skills" class="section" hidden></section>
+    <section id="experience" class="section" hidden></section>
+    <section id="certificates" class="section" hidden></section>
+    <section id="contact" class="section" hidden></section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <noscript>
+    <p style="padding:2rem;text-align:center">This portfolio needs JavaScript turned on to show its content.</p>
+  </noscript>
+</body>
+</html>

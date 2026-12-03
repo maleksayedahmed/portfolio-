@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <!-- This page can hold your GitHub token, so it only loads files from this site and only talks to api.github.com. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Admin — Portfolio</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script src="../assets/js/admin/theme-init.js"></script>
+  <script src="../assets/js/file-notice.js"></script>
+  <script type="module" src="../assets/js/admin/app.js"></script>
+</head>
+<body>
+  <div class="admin" id="app">
+    <div class="boot" style="grid-column:1/-1"><span class="spinner" aria-label="Loading"></span></div>
+  </div>
+  <div id="drawer-root"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <noscript><p style="padding:2rem;text-align:center">The admin panel needs JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Files that stay in the repo but are not deployed to the website
+README.md
+dev-server.mjs
+.claude
+IMG-*.jpg
+start.cmd
+.local
+.old-design

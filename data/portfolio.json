@@ -1,0 +1,1080 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-03T17:19:07.273Z",
+  "settings": {
+    "site_title": "Malik Sayed Ahmed — Software Engineer",
+    "meta_description": "Software engineer building Laravel platforms, SaaS products, CRMs, healthcare systems and integrations.",
+    "accent_color": "#ff7a45",
+    "default_theme": "dark",
+    "contact_form_endpoint": "",
+    "footer_note": "Built with plain HTML, CSS & JavaScript.",
+    "sections": {
+      "services": true,
+      "about": true,
+      "skills": true,
+      "projects": true,
+      "experience": true,
+      "certificates": true,
+      "contact": true
+    }
+  },
+  "about": {
+    "name": "Malik Nasser Sayed Ahmed",
+    "short_name": "Malik Sayed Ahmed",
+    "title": "Software Engineer",
+    "headline": "I build *Laravel platforms* that run real businesses.",
+    "bio": "Software engineer with 5+ years of full-stack experience. I design and ship SaaS products, hospital systems, CRMs and integrations — solid backends, clean APIs and admin panels teams actually enjoy using.",
+    "description": "I'm a software engineer with more than five years of experience building web platforms end to end — from database design and APIs to the dashboards and admin panels people use every day. Most of my work is in PHP and Laravel, with Tailwind, Alpine.js, Livewire and Vue on the front end.\n\nLately I've been building a multi-tenant gym management SaaS, a full hospital information system with insurance claims and AI-assisted consultations, a WhatsApp messaging gateway with a public REST API, and the API behind a used-book marketplace app. Many of these are fully bilingual, with Arabic (RTL) and English interfaces.\n\nI've led backend teams, owned the full development lifecycle of B2B platforms, and worked closely with designers and mobile developers to ship complete products. I care about clear architecture, role-based security, good documentation and code that the next developer can pick up easily.\n\nI hold a degree in Computer Systems Engineering from Palestine Technical College and have worked with teams in Saudi Arabia, Egypt, Oman and Palestine.",
+    "profile_image": "assets/img/profile.jpg",
+    "cv_file": "",
+    "email": "maliknasser.cse@gmail.com",
+    "show_email": true,
+    "phone": "",
+    "show_phone": false,
+    "location": "",
+    "show_location": false,
+    "available_for_work": true,
+    "availability_text": "Available for new projects",
+    "about_heading": "Engineer first, builder always.",
+    "contact_heading": "Let's build something that works.",
+    "contact_text": "Have a product to build, a system that needs rescuing, or a role to fill? Send me a message — I usually reply within a day.",
+    "social_links": [
+      {
+        "icon": "github",
+        "label": "GitHub",
+        "url": "https://github.com/maleksayedahmed"
+      },
+      {
+        "icon": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/malek-sayed-ahmed"
+      },
+      {
+        "icon": "mail",
+        "label": "Email",
+        "url": "mailto:maliknasser.cse@gmail.com"
+      }
+    ],
+    "stats": [
+      {
+        "value": "5+",
+        "label": "Years building for the web"
+      },
+      {
+        "value": "{projects}",
+        "label": "Projects in this portfolio"
+      },
+      {
+        "value": "4",
+        "label": "Countries — KSA, Egypt, Oman, Palestine"
+      },
+      {
+        "value": "AR · EN",
+        "label": "Bilingual, RTL-ready apps"
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "svc_backend",
+      "title": "Laravel backends & APIs",
+      "description": "Well-structured Laravel applications and REST APIs with authentication, roles and permissions, queues, and clear documentation for mobile and frontend teams.",
+      "icon": "server",
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "id": "svc_saas",
+      "title": "SaaS & multi-tenant platforms",
+      "description": "Subscription products where each customer gets their own space — plans, billing records, usage limits, tenant isolation and a platform admin to run it all.",
+      "icon": "layers",
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "id": "svc_dashboards",
+      "title": "Dashboards & business systems",
+      "description": "CRMs, ERPs and internal tools that match how a team really works: pipelines, scheduling, quotations and invoices, reports, PDF and Excel exports.",
+      "icon": "dashboard",
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "id": "svc_integrations",
+      "title": "Integrations",
+      "description": "Connecting your system to the outside world — WhatsApp, payment gateways, push notifications, insurance platforms, Google services and AI models.",
+      "icon": "plug",
+      "sort_order": 4,
+      "is_published": true
+    },
+    {
+      "id": "svc_bilingual",
+      "title": "Bilingual Arabic / English apps",
+      "description": "Interfaces that work properly in both directions — RTL layouts, translatable content and localized URLs from day one, not bolted on later.",
+      "icon": "globe",
+      "sort_order": 5,
+      "is_published": true
+    },
+    {
+      "id": "svc_lead",
+      "title": "Technical leadership",
+      "description": "Planning the architecture, reviewing code, splitting work across a team and keeping the project moving from first commit to production.",
+      "icon": "users",
+      "sort_order": 6,
+      "is_published": true
+    }
+  ],
+  "skills": [
+    {
+      "id": "skl_laravel",
+      "name": "Laravel",
+      "category": "Backend",
+      "highlight": true,
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "id": "skl_php",
+      "name": "PHP",
+      "category": "Backend",
+      "highlight": true,
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "id": "skl_rest",
+      "name": "REST API design",
+      "category": "Backend",
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "id": "skl_mysql",
+      "name": "MySQL",
+      "category": "Backend",
+      "sort_order": 4,
+      "is_published": true
+    },
+    {
+      "id": "skl_postgres",
+      "name": "PostgreSQL",
+      "category": "Backend",
+      "sort_order": 5,
+      "is_published": true
+    },
+    {
+      "id": "skl_mssql",
+      "name": "SQL Server",
+      "category": "Backend",
+      "sort_order": 6,
+      "is_published": true
+    },
+    {
+      "id": "skl_auth",
+      "name": "Sanctum & Passport",
+      "category": "Backend",
+      "sort_order": 7,
+      "is_published": true
+    },
+    {
+      "id": "skl_queues",
+      "name": "Queues & scheduled jobs",
+      "category": "Backend",
+      "sort_order": 8,
+      "is_published": true
+    },
+    {
+      "id": "skl_reverb",
+      "name": "Reverb / WebSockets",
+      "category": "Backend",
+      "sort_order": 9,
+      "is_published": true
+    },
+    {
+      "id": "skl_pest",
+      "name": "Pest & PHPUnit",
+      "category": "Backend",
+      "sort_order": 10,
+      "is_published": true
+    },
+    {
+      "id": "skl_js",
+      "name": "JavaScript",
+      "category": "Frontend",
+      "highlight": true,
+      "sort_order": 11,
+      "is_published": true
+    },
+    {
+      "id": "skl_tailwind",
+      "name": "Tailwind CSS",
+      "category": "Frontend",
+      "sort_order": 12,
+      "is_published": true
+    },
+    {
+      "id": "skl_alpine",
+      "name": "Alpine.js",
+      "category": "Frontend",
+      "sort_order": 13,
+      "is_published": true
+    },
+    {
+      "id": "skl_livewire",
+      "name": "Livewire",
+      "category": "Frontend",
+      "sort_order": 14,
+      "is_published": true
+    },
+    {
+      "id": "skl_vue",
+      "name": "Vue.js",
+      "category": "Frontend",
+      "sort_order": 15,
+      "is_published": true
+    },
+    {
+      "id": "skl_inertia",
+      "name": "Inertia.js",
+      "category": "Frontend",
+      "sort_order": 16,
+      "is_published": true
+    },
+    {
+      "id": "skl_blade",
+      "name": "Blade",
+      "category": "Frontend",
+      "sort_order": 17,
+      "is_published": true
+    },
+    {
+      "id": "skl_htmlcss",
+      "name": "HTML & CSS",
+      "category": "Frontend",
+      "sort_order": 18,
+      "is_published": true
+    },
+    {
+      "id": "skl_filament",
+      "name": "Filament",
+      "category": "Laravel ecosystem",
+      "highlight": true,
+      "sort_order": 19,
+      "is_published": true
+    },
+    {
+      "id": "skl_spatie",
+      "name": "Spatie Permission & Media Library",
+      "category": "Laravel ecosystem",
+      "sort_order": 20,
+      "is_published": true
+    },
+    {
+      "id": "skl_translatable",
+      "name": "Translatable content & localization",
+      "category": "Laravel ecosystem",
+      "sort_order": 21,
+      "is_published": true
+    },
+    {
+      "id": "skl_excel",
+      "name": "Laravel Excel",
+      "category": "Laravel ecosystem",
+      "sort_order": 22,
+      "is_published": true
+    },
+    {
+      "id": "skl_pdf",
+      "name": "PDF generation (DomPDF, mPDF)",
+      "category": "Laravel ecosystem",
+      "sort_order": 23,
+      "is_published": true
+    },
+    {
+      "id": "skl_ai_sdk",
+      "name": "Laravel AI SDK & OpenAI",
+      "category": "Laravel ecosystem",
+      "sort_order": 24,
+      "is_published": true
+    },
+    {
+      "id": "skl_whatsapp",
+      "name": "WhatsApp (Baileys)",
+      "category": "Integrations",
+      "sort_order": 25,
+      "is_published": true
+    },
+    {
+      "id": "skl_fcm",
+      "name": "Firebase Cloud Messaging",
+      "category": "Integrations",
+      "sort_order": 26,
+      "is_published": true
+    },
+    {
+      "id": "skl_onesignal",
+      "name": "OneSignal",
+      "category": "Integrations",
+      "sort_order": 27,
+      "is_published": true
+    },
+    {
+      "id": "skl_nphies",
+      "name": "NPHIES insurance claims",
+      "category": "Integrations",
+      "sort_order": 28,
+      "is_published": true
+    },
+    {
+      "id": "skl_google",
+      "name": "Google APIs",
+      "category": "Integrations",
+      "sort_order": 29,
+      "is_published": true
+    },
+    {
+      "id": "skl_payments",
+      "name": "Payment gateways",
+      "category": "Integrations",
+      "sort_order": 30,
+      "is_published": true
+    },
+    {
+      "id": "skl_git",
+      "name": "Git & GitHub",
+      "category": "Tools & DevOps",
+      "sort_order": 31,
+      "is_published": true
+    },
+    {
+      "id": "skl_docker",
+      "name": "Docker",
+      "category": "Tools & DevOps",
+      "sort_order": 32,
+      "is_published": true
+    },
+    {
+      "id": "skl_node",
+      "name": "Node.js & Express",
+      "category": "Tools & DevOps",
+      "sort_order": 33,
+      "is_published": true
+    },
+    {
+      "id": "skl_pm2",
+      "name": "PM2",
+      "category": "Tools & DevOps",
+      "sort_order": 34,
+      "is_published": true
+    },
+    {
+      "id": "skl_linux",
+      "name": "Linux servers",
+      "category": "Tools & DevOps",
+      "sort_order": 35,
+      "is_published": true
+    },
+    {
+      "id": "skl_aws",
+      "name": "AWS Lambda",
+      "category": "Tools & DevOps",
+      "sort_order": 36,
+      "is_published": true
+    },
+    {
+      "id": "skl_multitenant",
+      "name": "Multi-tenant architecture",
+      "category": "Practices",
+      "sort_order": 37,
+      "is_published": true
+    },
+    {
+      "id": "skl_rbac",
+      "name": "Role-based access control",
+      "category": "Practices",
+      "sort_order": 38,
+      "is_published": true
+    },
+    {
+      "id": "skl_repo",
+      "name": "Repository pattern & clean architecture",
+      "category": "Practices",
+      "sort_order": 39,
+      "is_published": true
+    },
+    {
+      "id": "skl_review",
+      "name": "Code review & team leadership",
+      "category": "Practices",
+      "sort_order": 40,
+      "is_published": true
+    },
+    {
+      "id": "skl_agile",
+      "name": "Agile / Scrum",
+      "category": "Practices",
+      "sort_order": 41,
+      "is_published": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_omnia",
+      "slug": "omnia-hospital-information-system",
+      "title": "OMNIA — Hospital Information System",
+      "category": "Healthcare",
+      "description": "A complete hospital and clinic system — from reception to discharge — with Saudi NPHIES insurance claims, AI-assisted consultations and an API for the patient mobile app.",
+      "content": "OMNIA runs the day-to-day work of a hospital or multi-department clinic. Reception, doctor queues, emergency, inpatient beds and admissions, surgery, laboratory, radiology, pharmacy and physiotherapy all live in one system, with HR, payroll and full accounting alongside.\n\nInsurance is built in: claims are exported in the Saudi NPHIES format through the Waseel platform, grouped into batches, and supporting files are merged automatically for submission.\n\nDuring consultations, doctors get AI-assisted suggestions and speech-to-text dictation, and the dental module adds tooth charting and imaging protocols. A separate REST API (46 endpoints, OTP login with lockout protection) powers the patient mobile app, and patients receive WhatsApp notifications.\n\nThe codebase covers more than 100 models across about 20 route files, with written documentation for accounting, HR, inpatient and the patient app.",
+      "features": [
+        "Reception, doctor queue, emergency, inpatient, surgery, lab, radiology, pharmacy and physio modules",
+        "NPHIES insurance claims through Waseel, with claim batches and automatic file merging",
+        "AI consultation suggestions and speech-to-text dictation",
+        "Dental charting and imaging protocols",
+        "Accounting: bank reconciliation, assets and depreciation, budgets, aging reports",
+        "HR and payroll",
+        "Patient app REST API with OTP login and WhatsApp notifications",
+        "Fully bilingual — Arabic and English"
+      ],
+      "technologies": [
+        "Laravel 13",
+        "PHP 8.3",
+        "Laravel AI SDK",
+        "Sanctum",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "MySQL"
+      ],
+      "cover_image": "",
+      "cover_color": "#0f9d8f",
+      "icon": "heart",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2026",
+      "status": "in_progress",
+      "live_url": "https://omnia-user.futuretechnomedia.com",
+      "github_url": "",
+      "featured": true,
+      "is_published": true,
+      "sort_order": 1
+    },
+    {
+      "id": "prj_gymnex",
+      "slug": "gymnex-gym-management-saas",
+      "title": "GYMNEX — Gym Management SaaS",
+      "category": "SaaS & Platforms",
+      "description": "A multi-tenant SaaS for gyms: members and memberships, payments and receipts, barcode check-in and reports — plus a platform area for running the SaaS itself.",
+      "content": "GYMNEX gives every gym its own isolated space to manage members, membership plans and freezes, member cards, payments and receipts. Front-desk staff check members in by scanning a barcode, and every attempt is logged for attendance reports.\n\nEach gym has four roles — owner, manager, receptionist and accountant — with permissions defined in code so they can't drift. Payments support reversals and refunds, and the financial reports stay consistent with them.\n\nThe GYMNEX team gets a platform area to manage gyms, SaaS plans and subscription payments, suspend or cancel accounts, watch revenue, edit the landing page and answer contact requests. An audit log records sensitive actions, and staff join through invitations.\n\nThe whole interface works in English (left to right) and Arabic (right to left). Architecture, security and business rules are documented in the repository, and the test suite runs on Pest.",
+      "features": [
+        "Isolated tenant per gym, with staff invitations",
+        "Four roles: owner, manager, receptionist, accountant",
+        "Members, membership plans, freezes and member cards",
+        "Barcode check-in with logged attempts and attendance",
+        "Payments, receipts, reversals, refunds and financial reports",
+        "Platform admin: SaaS plans, subscriptions, suspensions, revenue",
+        "Audit log of sensitive actions",
+        "English and Arabic (RTL) interface"
+      ],
+      "technologies": [
+        "Laravel 13",
+        "PHP 8.4",
+        "Blade",
+        "Tailwind CSS 4",
+        "Vite",
+        "Pest",
+        "MySQL"
+      ],
+      "cover_image": "",
+      "cover_color": "#6d4aff",
+      "icon": "zap",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2026",
+      "status": "in_progress",
+      "live_url": "",
+      "github_url": "",
+      "featured": true,
+      "is_published": true,
+      "sort_order": 2
+    },
+    {
+      "id": "prj_whatsapp",
+      "slug": "whatsapp-gateway",
+      "title": "WhatsApp Gateway — Multi-number Messaging API",
+      "category": "SaaS & Platforms",
+      "description": "A SaaS where businesses connect several WhatsApp numbers, chat, send bulk messages and integrate through a documented REST API — backed by a separate Node.js session engine.",
+      "content": "Users link their WhatsApp numbers by scanning a QR code and watch each number's status update live. From the dashboard they can chat, send single messages, or upload a spreadsheet to send bulk messages.\n\nDevelopers get per-user API keys and a versioned REST API for sessions, messages, contacts, groups and numbers, with an in-app documentation page and a Postman collection. Outgoing webhooks are queued and retried automatically. Subscription plans set how many numbers and how many messages per month each customer can use, with rate limiting on top.\n\nThe WhatsApp connections themselves live in a separate Node.js service built on Baileys. It keeps sessions alive, reconnects them, holds messages while a number is starting up, and pushes QR codes, status changes and incoming messages back to Laravel. Splitting it out lets the Laravel app run on ordinary hosting while the engine runs under PM2 or Docker.",
+      "features": [
+        "Multiple WhatsApp numbers per account, linked by QR code",
+        "Live session status with Laravel Reverb",
+        "Chats, single messages and bulk sending from a spreadsheet",
+        "REST API v1 with per-user API keys, docs page and Postman export",
+        "Plans, subscriptions, monthly usage limits and rate limiting",
+        "Queued outgoing webhooks with retries",
+        "Node.js session engine with shared-secret auth and IP allow-list",
+        "Runs under PM2 or Docker"
+      ],
+      "technologies": [
+        "Laravel 13",
+        "Livewire 3",
+        "Laravel Reverb",
+        "Sanctum",
+        "Spatie Permission",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "Baileys",
+        "Docker"
+      ],
+      "cover_image": "",
+      "cover_color": "#14a44d",
+      "icon": "message",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2026",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": true,
+      "is_published": true,
+      "sort_order": 3
+    },
+    {
+      "id": "prj_warraq",
+      "slug": "warraq-book-swap-app",
+      "title": "Warraq — Used-Book Swap & Sell App",
+      "category": "Mobile & APIs",
+      "description": "The API, admin dashboard and landing page behind Warraq, an app that lets readers in Egypt swap and sell their used books.",
+      "content": "Warraq (ورّاق) connects readers who want to pass books on. Users list books with photos, make offers, agree a deal and chat about it in real time, then meet at a suggested safe meeting place in their governorate.\n\nThe backend was designed contract-first: an OpenAPI specification is the single source of truth for the Flutter mobile team, with an API changelog and a process for requesting changes. It covers OTP sign-in, listings, offers and deals, real-time chat with Laravel Reverb, push notifications with Firebase, ratings and reviews, reports and user blocking.\n\nA Filament admin lets the team moderate users, books and reports and manage categories, governorates and meeting places. The project also includes a full brand identity: logo, design tokens and a design-system page.",
+      "features": [
+        "Contract-first OpenAPI spec shared with the Flutter team",
+        "Book listings with photos, offers and deals",
+        "Real-time chat per deal (Laravel Reverb)",
+        "OTP sign-in and push notifications (Firebase)",
+        "Ratings, reviews, reports and user blocking",
+        "Governorates, areas and safe meeting places",
+        "Filament admin for moderation and content",
+        "Brand identity and design system"
+      ],
+      "technologies": [
+        "Laravel 13",
+        "PHP 8.4",
+        "Sanctum",
+        "Filament",
+        "Laravel Reverb",
+        "Firebase Cloud Messaging",
+        "OpenAPI",
+        "Pest",
+        "MySQL"
+      ],
+      "cover_image": "",
+      "cover_color": "#b5651d",
+      "icon": "smartphone",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2026",
+      "status": "in_progress",
+      "live_url": "",
+      "github_url": "",
+      "featured": true,
+      "is_published": true,
+      "sort_order": 4
+    },
+    {
+      "id": "prj_mailroom",
+      "slug": "mailroom-local-email-inbox",
+      "title": "Mailroom — Local Email Testing Inbox",
+      "category": "Developer Tools",
+      "description": "A local inbox that catches every email your apps send — like Mailtrap, but running on your own machine, written in plain PHP with zero dependencies.",
+      "content": "Point any project's SMTP settings at Mailroom and every email it sends lands in a local web inbox instead of reaching real people. Each project gets its own inbox, picked automatically from the SMTP username.\n\nEvery message can be previewed in a sandbox at desktop, tablet and mobile widths, or viewed as HTML, plain text or raw source, with headers, attachments and Bcc recipients. Mailroom also checks each email for common problems: a missing plain-text part, Gmail's 102 KB clipping limit, images without alt text, and empty or localhost links.\n\nThe inbox updates live with desktop notifications, search, keyboard shortcuts and a dark theme. A one-line command connects a Laravel project by editing its .env file (keeping a backup), and a companion one-page tool, Mail Test, sends hand-written test emails through any SMTP server.",
+      "features": [
+        "Built-in SMTP server and web inbox",
+        "One inbox per project, chosen by SMTP username",
+        "Sandboxed preview at desktop, tablet and mobile widths",
+        "Email checks: missing text part, Gmail clipping, alt text, broken links",
+        "Live inbox with notifications, search and keyboard shortcuts",
+        "php mailroom link <project> to connect a Laravel app",
+        "No Composer packages — plain PHP and SQLite"
+      ],
+      "technologies": [
+        "PHP 8.1+",
+        "SQLite",
+        "JavaScript",
+        "CSS"
+      ],
+      "cover_image": "",
+      "cover_color": "#2f6bff",
+      "icon": "mail",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2026",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": true,
+      "is_published": true,
+      "sort_order": 5
+    },
+    {
+      "id": "prj_smartup_crm",
+      "slug": "smartup-crm",
+      "title": "SMARTUP CRM — Sales Pipeline & Invoicing",
+      "category": "Business Systems",
+      "description": "A CRM that moves sales leads through teams and stages, with follow-ups, WhatsApp templates, quotations, invoices and a KPI dashboard.",
+      "content": "Leads are assigned to a team and a stage automatically from their category, and the required fields change with the category so the sales team only fills in what matters. Every lead keeps a timeline of actions, reminders and meetings.\n\nFollow-ups are built in: reminders with logs, WhatsApp message templates and automatic 'not attended' follow-ups. Meetings are scheduled through Google Meet, and meeting notes arrive automatically through a Fireflies webhook.\n\nWhen a deal moves forward, the team issues quotations and invoices with line items and payments, exported as PDF with QR codes. A statistics dashboard tracks KPIs across teams and branches. A second version of the system was later rebuilt with the repository pattern, adding visit and consultation scheduling, technical offers, reports and project tasks.",
+      "features": [
+        "Lead pipeline with automatic team and stage assignment",
+        "Category-specific required fields",
+        "Reminders, calendar and WhatsApp follow-up templates",
+        "Google Meet scheduling and Fireflies meeting notes",
+        "Quotations and invoices with PDF export and QR codes",
+        "KPI and statistics dashboard",
+        "Roles and permissions, branches, cities and districts",
+        "Arabic and English interface"
+      ],
+      "technologies": [
+        "Laravel 12",
+        "Blade",
+        "Tailwind CSS 4",
+        "Spatie Permission",
+        "Google API",
+        "Laravel Excel",
+        "mPDF",
+        "DomPDF"
+      ],
+      "cover_image": "",
+      "cover_color": "#e0315b",
+      "icon": "users",
+      "gallery": [],
+      "client": "SMARTUP",
+      "role": "",
+      "year": "2026",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": true,
+      "is_published": true,
+      "sort_order": 6,
+      "admin_note": "Add your role on this team project (e.g. lead developer)."
+    },
+    {
+      "id": "prj_aqar",
+      "slug": "aqar-vision-real-estate",
+      "title": "Aqar Vision — Real Estate Marketplace",
+      "category": "SaaS & Platforms",
+      "description": "A Saudi real estate marketplace where users, agents and agencies post property ads, buy ad packages, search on a map and chat in real time.",
+      "content": "Aqar Vision lets anyone list a property in two steps, with media upload and moderation before ads go live. Ad packages from Basic to Exceptional and subscription plans control visibility, and users can upgrade from individual to agent to agency by submitting their commercial records and licenses.\n\nBuyers search and filter by city, district, price, area and number of rooms, or browse on a map, save favourites and chat with the advertiser in real time. Agencies invite and manage their agents.\n\nThe project was built by a small team and is documented in depth, with API, database schema and developer guides.",
+      "features": [
+        "Two-step ad creation with media and moderation",
+        "Ad packages and subscription plans",
+        "User → agent → agency upgrades with license checks",
+        "Search, filters and map view",
+        "Real-time chat with AI assistance",
+        "Favourites and agency team management",
+        "Arabic and English"
+      ],
+      "technologies": [
+        "Laravel 12",
+        "Livewire 3",
+        "Sanctum",
+        "OpenAI",
+        "Spatie Media Library",
+        "Tailwind CSS",
+        "MySQL"
+      ],
+      "cover_image": "",
+      "cover_color": "#c48a12",
+      "icon": "building",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2026",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": true,
+      "sort_order": 7,
+      "admin_note": "Team project — add your role."
+    },
+    {
+      "id": "prj_paw",
+      "slug": "paw-and-claw-pet-care",
+      "title": "Paw & Claw — Pet Care Platform",
+      "category": "Mobile & APIs",
+      "description": "The REST API and bilingual admin behind a pet-care mobile app: pet profiles, vet bookings, a pet shop and a community feed.",
+      "content": "Pet owners create profiles for their pets, book appointments with vets in available time slots, and rate and review them afterwards. Vets have their own specializations, working days and schedules.\n\nThe app includes a full pet shop — products, brands, variants, cart, orders, coupons and package offers — and a community area with posts, likes, comments and a blog. Push notifications go out through Firebase and OneSignal.\n\nThe Laravel backend exposes around 100 API routes for the mobile app and a role-based admin dashboard in Arabic and English. A later version added a vet portal and pet medical records with examinations and medication schedules.",
+      "features": [
+        "Pet profiles by category",
+        "Vet bookings with time slots, ratings and reviews",
+        "Pet shop: variants, cart, orders, coupons, package offers",
+        "Community posts, likes, comments and blog",
+        "Push notifications (Firebase, OneSignal)",
+        "Role-based bilingual admin dashboard",
+        "Vet portal and medical records (later version)"
+      ],
+      "technologies": [
+        "Laravel 11",
+        "Sanctum",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "Firebase",
+        "OneSignal",
+        "Spatie Permission",
+        "DomPDF"
+      ],
+      "cover_image": "",
+      "cover_color": "#8b3dff",
+      "icon": "heart",
+      "gallery": [],
+      "client": "Future Sword",
+      "role": "",
+      "year": "2025",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": true,
+      "sort_order": 8,
+      "admin_note": "Agency project — check you're allowed to show it and add your role."
+    },
+    {
+      "id": "prj_future_technomedia",
+      "slug": "future-technomedia-website",
+      "title": "Future Technomedia — Corporate Website & CMS",
+      "category": "Websites & CMS",
+      "description": "A bilingual company website run entirely from a CMS: project showcase with pricing plans, blog, gallery, FAQ and a menu builder.",
+      "content": "Everything on the site is editable from the admin panel. Projects are presented with their features, tech stack, pricing plans (fixed price or discounted), a video and a downloadable PDF.\n\nThe CMS also manages a blog with categories, tags and comments, a categorised gallery, testimonials, clients, stats, FAQ, sliders, page sections and a menu builder, together with site settings, social links and contact messages.",
+      "features": [
+        "Project showcase with pricing plans, video and PDF",
+        "Blog with categories, tags and comments",
+        "Gallery, testimonials, clients and FAQ",
+        "Menu builder and page sections",
+        "Site settings and contact messages",
+        "Arabic and English"
+      ],
+      "technologies": [
+        "Laravel 12",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "Video.js",
+        "Spatie Media Library"
+      ],
+      "cover_image": "",
+      "cover_color": "#4b55e8",
+      "icon": "globe",
+      "gallery": [],
+      "client": "Future Technomedia",
+      "role": "",
+      "year": "2026",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": true,
+      "sort_order": 9
+    },
+    {
+      "id": "prj_albain",
+      "slug": "albain-supplies-catalog",
+      "title": "Albain Supplies — Product Catalog",
+      "category": "Websites & CMS",
+      "description": "A bilingual product catalog website for a supplies company, with live search, product inquiries and a full admin panel.",
+      "content": "Visitors browse products by category, see detailed specifications, find items instantly with live search and send an inquiry about any product.\n\nThe admin panel manages products and their specifications, categories, home sliders, partners, about-us content and company information, and collects inquiries in an inbox. Admin users get roles and permissions.",
+      "features": [
+        "Product catalog with categories and specifications",
+        "Live AJAX search",
+        "Product inquiry form and admin inbox",
+        "Sliders, partners and company information",
+        "Admin roles and permissions",
+        "Arabic and English"
+      ],
+      "technologies": [
+        "Laravel 12",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "Spatie Permission",
+        "Spatie Media Library"
+      ],
+      "cover_image": "",
+      "cover_color": "#0b78b8",
+      "icon": "cart",
+      "gallery": [],
+      "client": "Albain Supplies",
+      "role": "",
+      "year": "2025",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": true,
+      "sort_order": 10
+    },
+    {
+      "id": "prj_visa",
+      "slug": "visa-services-portal",
+      "title": "Visa Services Portal",
+      "category": "Websites & CMS",
+      "description": "A bilingual portal listing visa types and requirements by country, with services, a blog and a small API for the mobile app.",
+      "content": "Visitors look up a country and see the visa types available — tourist, business, work and more — with detailed requirement pages. Countries carry their ISO code, currency and calling code.\n\nThe admin panel manages countries, visa types, services, blog posts and comments, sliders and site settings, with roles for the admin team. A small API serves cities and areas to the mobile app.",
+      "features": [
+        "Visa types and requirements per country",
+        "Services and categories",
+        "Blog with comments",
+        "Admin with roles and permissions",
+        "Mobile API",
+        "Arabic and English"
+      ],
+      "technologies": [
+        "Laravel 11",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "Spatie Translatable",
+        "Spatie Permission"
+      ],
+      "cover_image": "",
+      "cover_color": "#1f8a70",
+      "icon": "map-pin",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2025",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": true,
+      "sort_order": 11
+    },
+    {
+      "id": "prj_smartup_site",
+      "slug": "smartup-website",
+      "title": "SmartUp — Company Website & CMS",
+      "category": "Websites & CMS",
+      "description": "A bilingual marketing website for a software company, with system and package pages, consultation booking and a dashboard to manage everything.",
+      "content": "Visitors browse the company's software systems and packages, compare features and specs, and book a consultation or a maintenance visit through a multi-step form.\n\nThe dashboard manages banners, systems with features and attachments, packages, partners, clients, testimonials, gallery, branches and contact info, with admins and roles. An API exposes the home content to other apps.",
+      "features": [
+        "Systems and packages with features, specs and benefits",
+        "Multi-step consultation and maintenance booking",
+        "Partners, clients, testimonials and gallery",
+        "Admins, roles and data tables",
+        "Content API",
+        "Arabic and English"
+      ],
+      "technologies": [
+        "Laravel 10",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "Passport",
+        "Spatie Media Library",
+        "Yajra DataTables"
+      ],
+      "cover_image": "",
+      "cover_color": "#d9480f",
+      "icon": "globe",
+      "gallery": [],
+      "client": "SMARTUP",
+      "role": "",
+      "year": "2026",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": true,
+      "sort_order": 12
+    },
+    {
+      "id": "prj_basira",
+      "slug": "basira-decision-dashboard",
+      "title": "Basira — AI Decision-Support Dashboard",
+      "category": "Business Systems",
+      "description": "An Arabic decision-support platform that turns sector datasets into live dashboards, with an AI analyst you can question in plain language.",
+      "content": "Basira (بصيرة) imports datasets from Excel and presents them as sector dashboards with drill-down on every card.\n\nOn top sits an AI analyst built on the Laravel AI SDK: it answers questions in Arabic through a semantic data layer, calls tools to fetch figures, draws charts, and saves analyses for later. Voice questions are transcribed automatically, and the AI endpoints are rate-limited.",
+      "features": [
+        "Sector dashboards with drill-down",
+        "Excel dataset importers",
+        "AI analyst with tool calls and generated charts",
+        "Saved analyses",
+        "Voice questions with transcription",
+        "Arabic, right-to-left interface"
+      ],
+      "technologies": [
+        "Laravel 13",
+        "PHP 8.4",
+        "Laravel AI SDK",
+        "Blade",
+        "Tailwind CSS 4"
+      ],
+      "cover_image": "",
+      "cover_color": "#155e75",
+      "icon": "bot",
+      "gallery": [],
+      "client": "",
+      "role": "",
+      "year": "2026",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": false,
+      "sort_order": 13,
+      "admin_note": "Hidden: check you're allowed to show this one publicly before switching it on."
+    },
+    {
+      "id": "prj_pickchance",
+      "slug": "pickchance-b2b-platform",
+      "title": "Pickchance — B2B Marketplace",
+      "category": "Business Systems",
+      "description": "A B2B marketplace connecting businesses to trade, with business verification, product catalogs and integrated payments.",
+      "content": "Led the backend team for Pickchance, a platform that connects businesses and facilitates trade between them. The backend was designed for scale, with secure API integrations and third-party services.\n\nThe platform covers user authentication and business verification, product catalog management, payment processing and an admin dashboard.",
+      "features": [
+        "Business verification",
+        "Product catalog management",
+        "Secure API integrations",
+        "Payment processing",
+        "Admin dashboard"
+      ],
+      "technologies": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "REST APIs"
+      ],
+      "cover_image": "",
+      "cover_color": "#334155",
+      "icon": "briefcase",
+      "gallery": [],
+      "client": "Pickchance",
+      "role": "Backend team lead",
+      "year": "",
+      "status": "completed",
+      "live_url": "https://pickchance.com",
+      "github_url": "",
+      "featured": false,
+      "is_published": false,
+      "sort_order": 14,
+      "admin_note": "From your old portfolio — check the details and add the year, then switch on."
+    },
+    {
+      "id": "prj_iot_safety",
+      "slug": "iot-safety-monitoring",
+      "title": "IoT Safety Monitoring for Data Centres",
+      "category": "Business Systems",
+      "description": "Real-time environmental monitoring for data centres, with automatic alerts and emergency response steps.",
+      "content": "An IoT system that watches temperature, humidity, smoke and access sensors in a data centre and raises alerts the moment something goes wrong, following predefined emergency protocols and notifying the team on mobile.",
+      "features": [
+        "Real-time sensor monitoring",
+        "Automatic alerts and emergency protocols",
+        "Mobile notifications"
+      ],
+      "technologies": [
+        "Python",
+        "AWS Lambda",
+        "MySQL",
+        "IoT sensors"
+      ],
+      "cover_image": "",
+      "cover_color": "#475569",
+      "icon": "shield",
+      "gallery": [],
+      "client": "Aura for Integrated Solutions",
+      "role": "",
+      "year": "",
+      "status": "completed",
+      "live_url": "",
+      "github_url": "",
+      "featured": false,
+      "is_published": false,
+      "sort_order": 15,
+      "admin_note": "From your old portfolio — check the details and add the year, then switch on."
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp_pickchance",
+      "role": "Backend Team Lead",
+      "company": "Pickchance",
+      "location": "",
+      "start_date": "",
+      "end_date": "",
+      "is_current": false,
+      "description": "Led the backend team for a B2B marketplace and oversaw its full development lifecycle.",
+      "highlights": [
+        "Designed a scalable backend architecture",
+        "Integrated secure APIs and third-party services",
+        "Coordinated with UX/UI designers and mobile developers"
+      ],
+      "is_published": false,
+      "sort_order": 1,
+      "admin_note": "Add the dates (and check the title), then switch on."
+    },
+    {
+      "id": "exp_future_sword",
+      "role": "Laravel Developer",
+      "company": "Future Sword",
+      "location": "",
+      "start_date": "",
+      "end_date": "",
+      "is_current": false,
+      "description": "Built backends, APIs and admin dashboards for agency clients, including a pet-care platform and booking systems.",
+      "highlights": [],
+      "is_published": false,
+      "sort_order": 2,
+      "admin_note": "Add the dates (and check the title), then switch on."
+    },
+    {
+      "id": "exp_future_technomedia",
+      "role": "Full-stack Developer",
+      "company": "Future Technomedia",
+      "location": "",
+      "start_date": "",
+      "end_date": "",
+      "is_current": false,
+      "description": "Developed company websites, CMS platforms and business systems.",
+      "highlights": [],
+      "is_published": false,
+      "sort_order": 3,
+      "admin_note": "Add the dates (and check the title), then switch on."
+    },
+    {
+      "id": "exp_aura",
+      "role": "Software Engineer",
+      "company": "Aura for Integrated Solutions",
+      "location": "",
+      "start_date": "",
+      "end_date": "",
+      "is_current": false,
+      "description": "Worked on IoT solutions, including safety monitoring for data centres and indoor navigation.",
+      "highlights": [],
+      "is_published": false,
+      "sort_order": 4,
+      "admin_note": "Add the dates (and check the title), then switch on."
+    }
+  ],
+  "certificates": [
+    {
+      "id": "crt_degree",
+      "kind": "education",
+      "title": "B.Sc. Computer Systems Engineering",
+      "issuer": "Palestine Technical College",
+      "issue_date": "",
+      "expiry_date": "",
+      "credential_id": "",
+      "certificate_url": "",
+      "description": "Software development, system architecture and engineering principles.",
+      "is_published": true,
+      "sort_order": 1,
+      "admin_note": "Add your graduation year."
+    }
+  ]
+}

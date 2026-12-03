@@ -1,0 +1,10 @@
+# Keep line endings as LF so the admin panel can tell whether your local data file matches GitHub.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.gif binary
+*.pdf binary

@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f6f4ef;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #edeae2;
+  --fg: #121418;
+  --fg-muted: #565963;
+  --fg-faint: #5c606b;
+  --border: rgba(18, 20, 24, 0.11);
+  --border-strong: rgba(18, 20, 24, 0.22);
+  --accent: #a66f22;
+  --accent-soft: rgba(166, 111, 34, 0.11);
+  --accent-border: rgba(166, 111, 34, 0.32);
+  --live: #15803d;
+  --grid-line: rgba(18, 20, 24, 0.045);
+  --shadow-card: 0 1px 2px rgba(18, 20, 24, 0.04), 0 12px 32px -16px rgba(18, 20, 24, 0.12);
+}
+
+.dark {
+  --bg: #0a0c10;
+  --bg-elevated: #11141b;
+  --bg-subtle: #161a23;
+  --fg: #f3f0e8;
+  --fg-muted: #a1a4ae;
+  --fg-faint: #8f95a6;
+  --border: rgba(243, 240, 232, 0.09);
+  --border-strong: rgba(243, 240, 232, 0.2);
+  --accent: #d8a657;
+  --accent-soft: rgba(216, 166, 87, 0.12);
+  --accent-border: rgba(216, 166, 87, 0.34);
+  --live: #22c55e;
+  --grid-line: rgba(243, 240, 232, 0.035);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 24px 56px -28px rgba(0, 0, 0, 0.72);
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color 0.28s ease, color 0.28s ease;
+}
+
+/* Subtle architectural technical blueprint grid overlay */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Refined selection colors */
+::selection {
+  background-color: var(--accent-soft);
+  color: var(--fg);
+}
+
+/* Custom hairline scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import confetti from "canvas-confetti";
 import {
@@ -17,7 +16,6 @@ import {
   MessageCircle,
   Phone,
   Send,
-  ShieldCheck,
   Star,
 } from "lucide-react";
 import type { ProfileData } from "@/types/portfolio";
@@ -271,7 +269,7 @@ export function ContactSection({ profile }: ContactSectionProps) {
                       Send a Direct Message
                     </h3>
                     <p className="mt-0.5 text-xs text-[var(--fg-muted)]">
-                      Saved directly to my Admin Inbox — I typically respond within 24 hours.
+                      Sent directly to my inbox — I typically respond within 24 hours.
                     </p>
                   </div>
                   <span className="hidden items-center gap-1.5 rounded-full border border-[var(--accent-border)] bg-[var(--accent-soft)] px-2.5 py-1 font-mono text-[10px] text-[var(--accent)] sm:inline-flex">
@@ -463,13 +461,6 @@ export function ContactSection({ profile }: ContactSectionProps) {
               <span>Mostaql</span>
               <ArrowUpRight className="h-3 w-3 opacity-60" />
             </a>
-            <Link
-              href="/admin"
-              className="inline-flex items-center gap-1 transition-colors hover:text-[var(--accent)]"
-            >
-              <ShieldCheck className="h-3.5 w-3.5" />
-              <span>Admin</span>
-            </Link>
             <a
               href="#top"
               className="font-mono text-[11px] uppercase tracking-wider text-[var(--accent)] hover:underline"

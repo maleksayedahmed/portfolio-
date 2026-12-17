@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { Download, Menu, Moon, ShieldCheck, Sun, X } from "lucide-react";
+import { Download, Menu, Moon, Sun, X } from "lucide-react";
 import { useTheme } from "@/components/ThemeProvider";
 import { cn } from "@/lib/utils";
 import type { ProfileData } from "@/types/portfolio";
@@ -126,15 +126,6 @@ export function Navbar({ profile }: NavbarProps) {
 
         {/* Actions */}
         <div className="flex items-center gap-2">
-          <Link
-            href="/admin"
-            aria-label="Open Admin Panel"
-            title="Admin Studio"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--fg-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
-          >
-            <ShieldCheck className="h-4 w-4" />
-          </Link>
-
           <button
             type="button"
             onClick={toggleTheme}
@@ -186,14 +177,6 @@ export function Navbar({ profile }: NavbarProps) {
                   {link.label}
                 </Link>
               ))}
-              <Link
-                href="/admin"
-                onClick={() => setMobileOpen(false)}
-                className="flex items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-medium text-[var(--fg-muted)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg)]"
-              >
-                <ShieldCheck className="h-4 w-4 text-[var(--accent)]" />
-                <span>Admin Studio</span>
-              </Link>
               <a
                 href={profile.cvPath}
                 download="Malik-Nasser-Sayed-Ahmed-CV.pdf"
